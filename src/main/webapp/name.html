@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bus Passenger Cookie Tracking</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background: linear-gradient(120deg, #141e30, #243b55);
+        margin: 0;
+        padding: 30px;
+    }
+
+    .container {
+        max-width: 400px;
+        margin: 50px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #243b55;
+    }
+
+    label {
+        display: block;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+
+    input {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 12px;
+        margin-top: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button, a {
+        box-sizing: border-box;
+        display: block;
+        width: 100%;
+        padding: 12px;
+        margin-top: 15px;
+        background: #243b55;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        text-align: center;
+        text-decoration: none;
+    }
+
+    a {
+        background: green;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Bus Passenger Tracking</h2>
+
+    <form action="CookieServlet" method="post">
+
+        <label>Passenger Name</label>
+
+        <input type="text" name="name"
+               placeholder="Enter passenger name"
+               required>
+
+        <button type="submit">Save Passenger Name</button>
+
+    </form>
+
+    <a href="CookieServlet">Check Returning Passenger</a>
+
+</div>
+
+</body>
+</html>
